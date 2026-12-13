@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="44" viewBox="0 0 760 44" role="img" aria-label="Specializations: AI &amp; ML Engineer, Full-Stack TypeScript Developer, Production LLM &amp; RAG Systems">
+  <style>
+    @keyframes cycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0px); }
+      33%, 95% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cycle2 {
+      0%, 30% { opacity: 0; transform: translateY(8px); }
+      35%, 61% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes cycle3 {
+      0%, 63% { opacity: 0; transform: translateY(8px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .line1 { animation: cycle1 9s ease-in-out infinite; }
+    .line2 { animation: cycle2 9s ease-in-out infinite; }
+    .line3 { animation: cycle3 9s ease-in-out infinite; }
+    .cursor { animation: cursorBlink 1s steps(1, end) infinite; }
+  </style>
+  <defs>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="43" rx="8" fill="#161b22" stroke="#30363d" />
+  <g class="line1">
+    <text x="380" y="27" text-anchor="middle" fill="url(#textGrad)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700">
+      &gt;_ AI &amp; ML Engineer · Production LLM Agents &amp; RAG Pipelines
+    </text>
+  </g>
+  <g class="line2">
+    <text x="380" y="27" text-anchor="middle" fill="url(#textGrad)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700">
+      &gt;_ Full-Stack TypeScript · Next.js, React, Node.js &amp; FastAPI
+    </text>
+  </g>
+  <g class="line3">
+    <text x="380" y="27" text-anchor="middle" fill="url(#textGrad)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700">
+      &gt;_ Data &amp; Cloud Systems · PostgreSQL, pgvector, MongoDB &amp; Docker
+    </text>
+  </g>
+  <rect class="cursor" x="728" y="13" width="8" height="18" rx="1.5" fill="#38bdf8" />
+</svg>

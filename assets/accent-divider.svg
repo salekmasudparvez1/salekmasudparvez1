@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="6" viewBox="0 0 840 6" role="img" aria-hidden="true">
+  <style>
+    @keyframes slideGlow {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(860px); }
+    }
+    .glow-bar {
+      animation: slideGlow 3.2s linear infinite;
+    }
+  </style>
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0ea5e9" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="trackClip">
+      <rect x="0" y="1.5" width="840" height="3" rx="1.5" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="1.5" width="840" height="3" rx="1.5" fill="url(#trackGrad)" />
+  <g clip-path="url(#trackClip)">
+    <rect class="glow-bar" x="0" y="1.5" width="260" height="3" rx="1.5" fill="url(#beamGrad)" />
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "salekmasudparvez1",
+  "version": "1.0.0",
+  "description": "Salek Masud Parvez — AI & ML Engineer · Full-Stack TypeScript & Python Developer GitHub Profile",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "marked": "^18.4.1"
+  }
+}
