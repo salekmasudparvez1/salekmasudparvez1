@@ -52,37 +52,37 @@ const renderDynamicProjectSvg = ({
   </style>
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#161b22" />
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#111827" />
     </linearGradient>
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${escapeXml(accent)}" stop-opacity="0" />
       <stop offset="50%" stop-color="${escapeXml(accent)}" stop-opacity="1" />
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clip">
       <rect x="0.75" y="0.75" width="408.5" height="162.5" rx="10" />
     </clipPath>
   </defs>
-  <rect x="0.75" y="0.75" width="408.5" height="162.5" rx="10" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.2" />
+  <rect x="0.75" y="0.75" width="408.5" height="162.5" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
   <g clip-path="url(#clip)">
-    <rect x="0" y="0" width="410" height="3" fill="#21262d" />
+    <rect x="0" y="0" width="410" height="3" fill="#1e293b" />
     <rect class="sweep" x="0" y="0" width="160" height="3" fill="url(#accentGrad)" />
   </g>
   <rect x="20" y="20" width="10" height="10" rx="2" fill="${escapeXml(accent)}" opacity="0.2" stroke="${escapeXml(accent)}" stroke-width="1" />
-  <text x="38" y="29" fill="#58a6ff" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14.5" font-weight="700">${escapeXml(name)}</text>
-  <rect x="330" y="16" width="60" height="20" rx="10" fill="#132a1f" stroke="#2ea043" stroke-width="0.9" />
-  <circle class="dot" cx="342" cy="26" r="3" fill="#3fb950" />
-  <text x="350" y="29.5" fill="#56d364" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600">LIVE</text>
-  <text x="20" y="58" fill="#c9d1d9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5">${escapeXml(desc1)}</text>
-  <text x="20" y="76" fill="#c9d1d9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5">${escapeXml(desc2)}</text>
-  <rect x="20" y="96" width="96" height="20" rx="4" fill="#21262d" stroke="#30363d" />
-  <text x="68" y="109.5" text-anchor="middle" fill="#8b949e" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">${escapeXml(lang)}</text>
-  <rect x="124" y="96" width="96" height="20" rx="4" fill="#21262d" stroke="#30363d" />
-  <text x="172" y="109.5" text-anchor="middle" fill="#8b949e" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">${escapeXml(tag)}</text>
-  <line x1="20" y1="130" x2="390" y2="130" stroke="#21262d" stroke-width="1" />
+  <text x="38" y="29" fill="#38bdf8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14.5" font-weight="700">${escapeXml(name)}</text>
+  <rect x="330" y="16" width="60" height="20" rx="10" fill="#091f1a" stroke="#10b981" stroke-opacity="0.7" stroke-width="0.9" />
+  <circle class="dot" cx="342" cy="26" r="3" fill="#10b981" />
+  <text x="350" y="29.5" fill="#34d399" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600">LIVE</text>
+  <text x="20" y="58" fill="#cbd5e1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5">${escapeXml(desc1)}</text>
+  <text x="20" y="76" fill="#cbd5e1" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5">${escapeXml(desc2)}</text>
+  <rect x="20" y="96" width="96" height="20" rx="4" fill="#111827" stroke="#1e293b" />
+  <text x="68" y="109.5" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">${escapeXml(lang)}</text>
+  <rect x="124" y="96" width="96" height="20" rx="4" fill="#111827" stroke="#1e293b" />
+  <text x="172" y="109.5" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10">${escapeXml(tag)}</text>
+  <line x1="20" y1="130" x2="390" y2="130" stroke="#1e293b" stroke-width="1" />
   <circle cx="25" cy="146" r="4.5" fill="${escapeXml(langColor)}" />
-  <text x="36" y="149.5" fill="#8b949e" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">${escapeXml(live)}</text>
+  <text x="36" y="149.5" fill="#94a3b8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">${escapeXml(live)}</text>
 </svg>`;
 
 const renderHtml = (contentHtml, rawMarkdown) => {
@@ -119,18 +119,17 @@ const renderHtml = (contentHtml, rawMarkdown) => {
       :root,
       html[data-theme="dark"] {
         color-scheme: dark;
-        --bg-canvas: #0d1117;
-        --bg-shell: #0d1117;
-        --bg-header: #161b22;
-        --bg-subtle: #161b22;
-        --bg-btn: #21262d;
-        --bg-btn-hover: #30363d;
-        --border-default: #30363d;
-        --border-muted: #21262d;
-        --fg-default: #e6edf3;
-        --fg-muted: #8b949e;
-        --fg-accent: #58a6ff;
-        --icon-chip-bg: #f0f6fc;
+        --bg-canvas: #090d16;
+        --bg-shell: #0b111c;
+        --bg-header: #111827;
+        --bg-subtle: #111827;
+        --bg-btn: #161f30;
+        --bg-btn-hover: #1e293b;
+        --border-default: #1e293b;
+        --border-muted: #1e293b;
+        --fg-default: #e2e8f0;
+        --fg-muted: #94a3b8;
+        --fg-accent: #38bdf8;
       }
       html[data-theme="light"] {
         color-scheme: light;
@@ -316,12 +315,10 @@ const renderHtml = (contentHtml, rawMarkdown) => {
         border-radius: 6px;
       }
       .markdown-body img[width="52"] {
-        background-color: var(--icon-chip-bg);
-        padding: 6px;
-        border-radius: 10px;
-        box-sizing: content-box;
-        width: 42px;
-        height: 42px;
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+        border-radius: 12px;
         transition: transform 0.2s ease;
       }
       .markdown-body img[width="52"]:hover {

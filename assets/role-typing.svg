@@ -25,13 +25,16 @@
     .cursor { animation: cursorBlink 1s steps(1, end) infinite; }
   </style>
   <defs>
+    <linearGradient id="roleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#60a5fa" />
-      <stop offset="100%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="759" height="43" rx="8" fill="#161b22" stroke="#30363d" />
+  <rect x="0.5" y="0.5" width="759" height="43" rx="8" fill="url(#roleBg)" stroke="#1e293b" />
   <g class="line1">
     <text x="380" y="27" text-anchor="middle" fill="url(#textGrad)" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700">
       &gt;_ AI &amp; ML Engineer · Production LLM Agents &amp; RAG Pipelines
@@ -47,5 +50,5 @@
       &gt;_ Data &amp; Cloud Systems · PostgreSQL, pgvector, MongoDB &amp; Docker
     </text>
   </g>
-  <rect class="cursor" x="728" y="13" width="8" height="18" rx="1.5" fill="#38bdf8" />
+  <rect class="cursor" x="728" y="13" width="8" height="18" rx="1.5" fill="#10b981" />
 </svg>
