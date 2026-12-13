@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="34" viewBox="0 0 380 34" role="img" aria-label="Open to AI and Full-Stack Engineering Roles">
   <style>
     @keyframes pulseRing {
-      0% { transform: scale(1); opacity: 0.75; }
+      0% { transform: scale(1); opacity: 0.65; }
       70% { transform: scale(2.3); opacity: 0; }
       100% { transform: scale(2.3); opacity: 0; }
     }
@@ -26,18 +26,18 @@
   </style>
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090d16" />
-      <stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#10b981" stop-opacity="0.65" />
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.45" />
     </linearGradient>
     <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
     </linearGradient>
     <clipPath id="pillClip">
       <rect x="1" y="1" width="378" height="32" rx="16" />
@@ -48,8 +48,8 @@
     <rect class="shimmer" x="0" y="1" width="120" height="32" fill="url(#sweepGrad)" />
   </g>
   <circle class="pulse-ring" cx="22" cy="17" r="4.5" fill="#10b981" />
-  <circle class="pulse-dot" cx="22" cy="17" r="4.5" fill="#34d399" />
-  <text x="36" y="21" fill="#f1f5f9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.4">
+  <circle class="pulse-dot" cx="22" cy="17" r="4.5" fill="#059669" />
+  <text x="36" y="21" fill="#0f172a" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.4">
     OPEN TO AI &amp; FULL-STACK ENGINEERING ROLES
   </text>
 </svg>

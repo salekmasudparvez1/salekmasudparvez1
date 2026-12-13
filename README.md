@@ -6,14 +6,22 @@
 
 <p align="center">
   <a href="mailto:salekmasudparvez@gmail.com">
-    <img src="./assets/status-pulse.svg" alt="Open to AI &amp; Full-Stack Engineering Roles" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/status-pulse-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/status-pulse.svg" />
+      <img src="./assets/status-pulse.svg" alt="Open to AI &amp; Full-Stack Engineering Roles" />
+    </picture>
   </a>
 </p>
 
 <h1 align="center">Salek Masud Parvez</h1>
 
 <p align="center">
-  <img src="./assets/role-typing.svg" alt="AI &amp; ML Engineer · Full-Stack TypeScript &amp; Python Developer" width="760" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/role-typing-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/role-typing.svg" />
+    <img src="./assets/role-typing.svg" alt="AI &amp; ML Engineer · Full-Stack TypeScript &amp; Python Developer" width="760" />
+  </picture>
 </p>
 
 <p align="center">
@@ -25,7 +33,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/accent-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/accent-divider.svg" />
+    <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  </picture>
 </p>
 
 ## Recruiter Snapshot
@@ -39,7 +51,11 @@ I am **Salek Masud Parvez**, an **AI & Full-Stack Engineer** focused on shipping
 | **Backend &amp; Data Infrastructure** | Low-latency REST APIs, FastAPI services, schema design, indexing, and containerized deployments | Node.js, Express, FastAPI, PostgreSQL, MongoDB, Mongoose, Firebase, Docker |
 
 <p align="center">
-  <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/accent-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/accent-divider.svg" />
+    <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  </picture>
 </p>
 
 ## Featured Projects
@@ -48,63 +64,115 @@ I am **Salek Masud Parvez**, an **AI & Full-Stack Engineer** focused on shipping
   <tr>
     <td width="50%" align="center">
       <a href="https://code-studio-26.vercel.app/studio">
-        <img src="./assets/project-code-studio.svg" alt="code-studio-26" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-code-studio-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-code-studio.svg" />
+          <img src="./assets/project-code-studio.svg" alt="code-studio-26" width="100%" />
+        </picture>
       </a>
       <br />
       <a href="https://github.com/salekmasudparvez1/code-studio-26">
-        <img src="./assets/btn-code.svg" alt="Code" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-code.svg" />
+          <img src="./assets/btn-code.svg" alt="Code" />
+        </picture>
       </a>
       &nbsp;
       <a href="https://code-studio-26.vercel.app/studio">
-        <img src="./assets/btn-live.svg" alt="Live" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-live.svg" />
+          <img src="./assets/btn-live.svg" alt="Live" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://phitron-draw.vercel.app">
-        <img src="./assets/project-parvezdraw.svg" alt="parvezdraw" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-parvezdraw-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-parvezdraw.svg" />
+          <img src="./assets/project-parvezdraw.svg" alt="parvezdraw" width="100%" />
+        </picture>
       </a>
       <br />
       <a href="https://github.com/salekmasudparvez1/parvezdraw">
-        <img src="./assets/btn-code.svg" alt="Code" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-code.svg" />
+          <img src="./assets/btn-code.svg" alt="Code" />
+        </picture>
       </a>
       &nbsp;
       <a href="https://phitron-draw.vercel.app">
-        <img src="./assets/btn-live.svg" alt="Live" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-live.svg" />
+          <img src="./assets/btn-live.svg" alt="Live" />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://deep-learning-note-webnote.vercel.app">
-        <img src="./assets/project-deep-learning.svg" alt="deep-learning-note" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-deep-learning-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-deep-learning.svg" />
+          <img src="./assets/project-deep-learning.svg" alt="deep-learning-note" width="100%" />
+        </picture>
       </a>
       <br />
       <a href="https://github.com/salekmasudparvez1/deep-learning-note">
-        <img src="./assets/btn-code.svg" alt="Code" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-code.svg" />
+          <img src="./assets/btn-code.svg" alt="Code" />
+        </picture>
       </a>
       &nbsp;
       <a href="https://deep-learning-note-webnote.vercel.app">
-        <img src="./assets/btn-live.svg" alt="Live" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-live.svg" />
+          <img src="./assets/btn-live.svg" alt="Live" />
+        </picture>
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://typeing-kappa.vercel.app">
-        <img src="./assets/project-typeing.svg" alt="typeing" width="100%" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-typeing-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/project-typeing.svg" />
+          <img src="./assets/project-typeing.svg" alt="typeing" width="100%" />
+        </picture>
       </a>
       <br />
       <a href="https://github.com/salekmasudparvez1/typeing">
-        <img src="./assets/btn-code.svg" alt="Code" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-code.svg" />
+          <img src="./assets/btn-code.svg" alt="Code" />
+        </picture>
       </a>
       &nbsp;
       <a href="https://typeing-kappa.vercel.app">
-        <img src="./assets/btn-live.svg" alt="Live" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/btn-live.svg" />
+          <img src="./assets/btn-live.svg" alt="Live" />
+        </picture>
       </a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/accent-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/accent-divider.svg" />
+    <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  </picture>
 </p>
 
 ## Technical Stack
@@ -133,23 +201,41 @@ I am **Salek Masud Parvez**, an **AI & Full-Stack Engineer** focused on shipping
 | **Databases &amp; DevOps** | PostgreSQL, pgvector, MongoDB, Mongoose, Firebase, Docker, Vercel |
 
 <p align="center">
-  <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/accent-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/accent-divider.svg" />
+    <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  </picture>
 </p>
 
 ## Live GitHub Telemetry
 
 <p align="center">
   <a href="https://github.com/salekmasudparvez1">
-    <img
-      src="https://smp-github-state.vercel.app/api/stats?username=salekmasudparvez1&theme=neural&variant=modern&animate=true&role=AI+%26+ML+Engineer"
-      alt="Salek Masud Parvez GitHub Stats"
-      width="100%"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://smp-github-state.vercel.app/api/stats?username=salekmasudparvez1&theme=neural&variant=modern&animate=true&role=AI+%26+ML+Engineer"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://smp-github-state.vercel.app/api/stats?username=salekmasudparvez1&theme=light&variant=modern&animate=true&role=AI+%26+ML+Engineer"
+      />
+      <img
+        src="https://smp-github-state.vercel.app/api/stats?username=salekmasudparvez1&theme=light&variant=modern&animate=true&role=AI+%26+ML+Engineer"
+        alt="Salek Masud Parvez GitHub Stats"
+        width="100%"
+      />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/accent-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/accent-divider.svg" />
+    <img src="./assets/accent-divider.svg" alt="" width="100%" />
+  </picture>
 </p>
 
 ## Current Focus &amp; Hiring Availability

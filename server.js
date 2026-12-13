@@ -95,7 +95,7 @@ const renderHtml = (contentHtml, rawMarkdown) => {
     .join('');
 
   return `<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -442,7 +442,7 @@ const renderHtml = (contentHtml, rawMarkdown) => {
           <span>README.md</span>
         </div>
         <div class="header-actions">
-          <button class="header-btn" id="theme-toggle-btn" type="button">Light mode</button>
+          <button class="header-btn" id="theme-toggle-btn" type="button">Dark mode</button>
           <a class="header-btn" href="/README.md" target="_blank" rel="noopener noreferrer">Raw</a>
           <button class="header-btn" id="copy-readme-btn" type="button">Copy README.md</button>
         </div>
@@ -477,12 +477,34 @@ const renderHtml = (contentHtml, rawMarkdown) => {
         });
       }
 
+      const syncPictureThemes = (theme) => {
+        document.querySelectorAll('#readme-preview picture').forEach((pic) => {
+          const darkSrc = pic.querySelector('source[media*="dark"]');
+          const lightSrc = pic.querySelector('source[media*="light"]');
+          const img = pic.querySelector('img');
+          if (!img) return;
+          if (!img.dataset.lightSrc) {
+            img.dataset.lightSrc = (lightSrc && lightSrc.getAttribute('srcset')) || img.getAttribute('src') || '';
+          }
+          if (!img.dataset.darkSrc && darkSrc) {
+            img.dataset.darkSrc = darkSrc.getAttribute('srcset') || '';
+          }
+          if (darkSrc) darkSrc.media = 'not all';
+          if (lightSrc) lightSrc.media = 'not all';
+          img.setAttribute('src', theme === 'dark' ? (img.dataset.darkSrc || img.dataset.lightSrc) : img.dataset.lightSrc);
+        });
+      };
+
+      syncPictureThemes('light');
+
       if (themeBtn) {
         themeBtn.addEventListener('click', () => {
           const root = document.documentElement;
           const isDark = root.getAttribute('data-theme') !== 'light';
-          root.setAttribute('data-theme', isDark ? 'light' : 'dark');
-          themeBtn.textContent = isDark ? 'Dark mode' : 'Light mode';
+          const nextTheme = isDark ? 'light' : 'dark';
+          root.setAttribute('data-theme', nextTheme);
+          themeBtn.textContent = nextTheme === 'dark' ? 'Light mode' : 'Dark mode';
+          syncPictureThemes(nextTheme);
         });
       }
 
